@@ -1,0 +1,31 @@
+/* Error Message Styling */
+.error {
+  display: inline-block;
+  background: rgba(255, 68, 68, 0.1);
+  color: #ff4444;
+  border: 1px solid rgba(255, 68, 68, 0.3);
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin: 12px auto;
+  box-shadow: 0 2px 6px rgba(255, 68, 68, 0.2);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Add subtle fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Optional: Make text shake slightly when displayed */
+.error.shake {
+  animation: shake 0.3s ease-in-out, fadeIn 0.3s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-4px); }
+  40%, 80% { transform: translateX(4px); }
+}

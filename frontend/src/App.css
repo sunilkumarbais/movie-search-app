@@ -1,0 +1,109 @@
+/* App Container */
+.app {
+  width: 95%;
+  margin: 0 auto;
+  padding: 20px;
+  color: #f5f5f5;
+  background: #0f0f0f;
+  min-height: 90vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Heading */
+.app h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+  color: #ff9800;
+  text-shadow: 0 2px 6px rgba(255, 152, 0, 0.5);
+}
+
+/* Loading & Error Messages */
+.muted {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+.error-message {
+  text-align: center;
+  color: #ff4d4d;
+  background: rgba(255, 77, 77, 0.1);
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* Movie Grid */
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Movie Card */
+.movie-card {
+  background: #1b1b1b;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(255, 152, 0, 0.2);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.movie-card h3 {
+  font-size: 1rem;
+  margin: 10px 0 5px;
+}
+
+.movie-card p {
+  color: #bbb;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+  gap: 10px;
+}
+
+.pagination button {
+  background: #ff9800;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.pagination button:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #e68900;
+}
+
+.pagination span {
+  font-size: 1rem;
+  color: #ddd;
+}
