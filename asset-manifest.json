@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/movie-search-app/static/css/main.d70a2b30.css",
+    "main.js": "/movie-search-app/static/js/main.ae7df5f3.js",
+    "index.html": "/movie-search-app/index.html",
+    "main.d70a2b30.css.map": "/movie-search-app/static/css/main.d70a2b30.css.map",
+    "main.ae7df5f3.js.map": "/movie-search-app/static/js/main.ae7df5f3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d70a2b30.css",
+    "static/js/main.ae7df5f3.js"
+  ]
+}
